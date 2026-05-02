@@ -1,0 +1,49 @@
+{
+  "name": "imagen-doc-cli",
+  "version": "1.0.0",
+  "description": "CLI tool for AI coding agents to generate images and create Word/Docs with them",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "imagen-doc": "./src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node src/cli.js --help"
+  },
+  "keywords": [
+    "cli",
+    "ai",
+    "image-generation",
+    "document",
+    "word",
+    "google-docs",
+    "claude-code",
+    "cursor",
+    "coding-agent"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^12.0.0",
+    "ora": "^7.0.1",
+    "inquirer": "^9.2.12",
+    "axios": "^1.6.5",
+    "form-data": "^4.0.0",
+    "node-fetch": "^3.3.2",
+    "dotenv": "^16.4.0",
+    "js-yaml": "^4.1.0",
+    "docx": "^8.5.0",
+    "pptxgenjs": "^3.12.0",
+    "marked": "^11.1.1",
+    "sanitize-filename": "^9.0.1",
+    "chalk": "^5.3.0",
+    "cli-progress": "^3.12.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "imageProvider": "dalle",
+  "google": {
+    "projectId": "",
+    "location": "us-central1",
+    "serviceAccountKey": ""
+  },
+  "openai": {
+    "apiKey": "",
+    "organization": ""
+  },
+  "stability": {
+    "apiKey": ""
+  },
+  "replicate": {
+    "apiKey": ""
+  },
+  "googleDocs": {
+    "enabled": false,
+    "clientId": "",
+    "clientSecret": ""
+  },
+  "defaultFormat": "docx",
+  "defaultImageWidth": 5,
+  "defaultAspectRatio": "1:1",
+  "outputDir": "./output",
+  "_note": "Add your API keys above. See .env.example for environment variable names."
+}
